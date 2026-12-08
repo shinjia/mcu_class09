@@ -3,7 +3,7 @@
 #include <WiFiManager.h>
 
 // 設定熱點的示範密碼，不是路由器密碼。使用前可各組自行更換。
-const char PORTAL_PASSWORD[] = "Setup9284";
+const char PORTAL_PASSWORD[] = "00000000";
 char portalName[24];
 
 void showPortal(WiFiManager*) {

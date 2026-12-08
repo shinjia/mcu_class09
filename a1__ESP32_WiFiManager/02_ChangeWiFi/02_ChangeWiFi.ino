@@ -13,7 +13,7 @@ TFT_eSPI tft;
 // 開機或按 RESET 時不要按住 BOOT；程式跑起來後才長按。
 constexpr int CONFIG_BUTTON_PIN = 0;
 constexpr uint32_t HOLD_MS = 1000;
-const char PORTAL_PASSWORD[] = "Setup9284";  // 示範用，部署時請換成每台自己的密碼。
+const char PORTAL_PASSWORD[] = "00000000";  // 示範用，部署時請換成每台自己的密碼。
 char portalName[24];
 uint32_t pressedAt = 0;
 bool armed = false;
@@ -67,6 +67,7 @@ void showPortal(WiFiManager*) {
   tft.println("Portal timeout: 180 s");
 #endif
 }
+
 
 void openPortal() {
   // startConfigPortal() 由使用者觸發，不必先刪除目前的 Wi-Fi 設定。
